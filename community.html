@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dementia Caregiver Community | DementiaCare</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Community Header -->
+    <header class="community-header">
+        <div class="container">
+            <div class="community-nav">
+                <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+                <div class="community-info">
+                    <h1>Caregiver Community</h1>
+                    <p>24 members online</p>
+                </div>
+                <button class="community-menu-btn"><i class="fas fa-ellipsis-v"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Community Chat -->
+    <main class="community-chat">
+        <div class="container">
+            <!-- Date Divider -->
+            <div class="chat-date">Today</div>
+            
+            <!-- Sample Messages -->
+            <div class="message received">
+                <div class="message-sender">
+                    <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Sarah J" class="sender-avatar">
+                    <span class="sender-name">Sarah J</span>
+                    <span class="message-time">10:30 AM</span>
+                </div>
+                <div class="message-content">
+                    <p>Has anyone tried the new memory game app? My husband seems to enjoy it!</p>
+                </div>
+            </div>
+
+            <div class="message sent">
+                <div class="message-sender">
+                    <span class="sender-name">You</span>
+                    <span class="message-time">10:35 AM</span>
+                </div>
+                <div class="message-content">
+                    <p>Not yet! What's it called? My mom might benefit from it.</p>
+                </div>
+            </div>
+
+            <div class="message received">
+                <div class="message-sender">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael C" class="sender-avatar">
+                    <span class="sender-name">Michael C</span>
+                    <span class="message-time">10:38 AM</span>
+                </div>
+                <div class="message-content">
+                    <p>It's called "MindSpark". My dad has been using it for 2 weeks and I've noticed small improvements in his recall.</p>
+                    <div class="message-actions">
+                        <button class="action-btn"><i class="far fa-thumbs-up"></i></button>
+                        <button class="action-btn"><i class="far fa-comment"></i> Reply</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Message Input -->
+    <footer class="message-input-container">
+        <div class="container">
+            <div class="message-input">
+                <button class="input-btn"><i class="far fa-smile"></i></button>
+                <input type="text" placeholder="Type a message..." class="message-text">
+                <button class="input-btn"><i class="fas fa-paperclip"></i></button>
+                <button class="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="community.js"></script>
+</body>
+</html>
