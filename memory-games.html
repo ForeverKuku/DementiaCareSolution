@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Games | DementiaCare</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .game-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+        }
+        
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .game-image {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .game-content {
+            padding: 20px;
+        }
+        
+        .game-content h3 {
+            margin-top: 0;
+            color: #3a3a3a;
+        }
+        
+        .game-content p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        .game-difficulty {
+            display: flex;
+            margin-bottom: 15px;
+        }
+        
+        .difficulty-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+        
+        .benefits-list {
+            background: #f8f9fa;
+            padding: 40px 0;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .benefit-icon {
+            background: #6e8efb;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h1>DementiaCare</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#testimonials">Testimonials</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="feature-page-header" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+        <div class="container">
+            <h1><i class="fas fa-brain"></i> Memory Games</h1>
+            <p>Engaging cognitive exercises designed by dementia specialists</p>
+        </div>
+    </section>
+
+    <section class="feature-details">
+        <div class="container">
+            <div class="feature-content">
+                <div class="feature-description">
+                    <h2>Stimulating Cognitive Activities</h2>
+                    <p>Our memory games are specially designed to help maintain cognitive function and provide enjoyable mental stimulation for people with dementia. The games adapt to the user's ability level and progress.</p>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div>
+                            <h3>Brain Stimulation</h3>
+                            <p>Helps maintain neural connections and slow cognitive decline</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <div>
+                            <h3>Mood Enhancement</h3>
+                            <p>Provides a sense of accomplishment and enjoyment</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-sliders-h"></i>
+                        </div>
+                        <div>
+                            <h3>Adaptive Difficulty</h3>
+                            <p>Automatically adjusts to the user's ability level</p>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary">Try Our Games</button>
+                </div>
+                <div class="feature-image">
+                    <img src="https://images.pexels.com/photos/5904932/pexels-photo-5904932.jpeg" alt="Elderly person using tablet for memory games">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="games-section">
+        <div class="container">
+            <h2 class="section-title">Our Memory Game Collection</h2>
+            <p class="section-subtitle">Designed by neurologists and dementia specialists</p>
+            
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-image" style="background-image: url('https://images.pexels.com/photos/5904932/pexels-photo-5904932.jpeg');"></div>
+                    <div class="game-content">
+                        <h3>Memory Match</h3>
+                        <div class="game-difficulty">
+                            <div class="difficulty-dot" style="background: #4CAF50;"></div>
+                            <div class="difficulty-dot" style="background: #4CAF50;"></div>
+                            <div class="difficulty-dot" style="background: #f1f1f1;"></div>
+                            <span style="margin-left: 10px; color: #666;">Medium</span>
+                        </div>
+                        <p>Classic matching game with customizable difficulty levels and themes that trigger positive memories.</p>
+                        <button class="btn btn-outline">Play Game</button>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image" style="background-image: url('https://images.pexels.com/photos/5905449/pexels-photo-5905449.jpeg');"></div>
+                    <div class="game-content">
+                        <h3>Word Recall</h3>
+                        <div class="game-difficulty">
+                            <div class="difficulty-dot" style="background: #4CAF50;"></div>
+                            <div class="difficulty-dot" style="background: #f1f1f1;"></div>
+                            <div class="difficulty-dot" style="background: #f1f1f1;"></div>
+                            <span style="margin-left: 10px; color: #666;">Easy</span>
+                        </div>
+                        <p>Simple word association game that helps with language retention and verbal skills.</p>
+                        <button class="btn btn-outline">Play Game</button>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image" style="background-image: url('https://images.pexels.com/photos/5904936/pexels-photo-5904936.jpeg');"></div>
+                    <div class="game-content">
+                        <h3>Pattern Recognition</h3>
+                        <div class="game-difficulty">
+                            <div class="difficulty-dot" style="background: #4CAF50;"></div>
+                            <div class="difficulty-dot" style="background: #4CAF50;"></div>
+                            <div class="difficulty-dot" style="background: #4CAF50;"></div>
+                            <span style="margin-left: 10px; color: #666;">Hard</span>
+                        </div>
+                        <p>Identify and complete patterns to exercise visual-spatial reasoning and logic skills.</p>
+                        <button class="btn btn-outline">Play Game</button>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image" style="background-image: url('https://images.pexels.com/photos/5905444/pexels-photo-5905444.jpeg');"></div>
+                    <div class="game-content">
+                        <h3>Reminiscence Therapy</h3>
+                        <div class="game-difficulty">
+                            <div class="difficulty-dot" style="background: #4CAF50;"></div>
+                            <div class="difficulty-dot" style="background: #f1f1f1;"></div>
+                            <div class="difficulty-dot" style="background: #f1f1f1;"></div>
+                            <span style="margin-left: 10px; color: #666;">Easy</span>
+                        </div>
+                        <p>Personalized photo-based activities that stimulate memory recall and conversation.</p>
+                        <button class="btn btn-outline">Play Game</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits-list">
+        <div class="container">
+            <h2 class="section-title">Benefits of Memory Games for Dementia</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div>
+                        <h3>Slows Cognitive Decline</h3>
+                        <p>Regular mental stimulation can help slow the progression of dementia symptoms</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div>
+                        <h3>Improves Mood</h3>
+                        <p>Provides a sense of accomplishment and can reduce anxiety and depression</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div>
+                        <h3>Encourages Communication</h3>
+                        <p>Games can serve as conversation starters between patients and caregivers</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <div>
+                        <h3>Social Interaction</h3>
+                        <p>Can be played with family members or caregivers for bonding experiences</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-testimonials">
+        <div class="container">
+            <h2>What Families Say About Our Memory Games</h2>
+            <div class="testimonial-card">
+                <p>"My mother looks forward to her daily memory games. They've become a highlight of her day and I've noticed improvements in her recall and mood since she started using them."</p>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Jennifer K.">
+                    <span>Jennifer K., Daughter</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h2>DementiaCare</h2>
+                    </div>
+                    <p>Providing compassionate dementia care and support for families worldwide.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="links-group">
+                        <h3>Services</h3>
+                        <ul>
+                            <li><a href="#">Care Programs</a></li>
+                            <li><a href="#">Memory Care Centers</a></li>
+                            <li><a href="#">Family Support</a></li>
+                            <li><a href="#">Respite Care</a></li>
+                        </ul>
+                    </div>
+                    <div class="links-group">
+                        <h3>Resources</h3>
+                        <ul>
+                            <li><a href="#">Care Guides</a></li>
+                            <li><a href="#">Support Groups</a></li>
+                            <li><a href="#">Educational Materials</a></li>
+                            <li><a href="#">Video Library</a></li>
+                        </ul>
+                    </div>
+                    <div class="links-group">
+                        <h3>Company</h3>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Our Team</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 DementiaCare. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
